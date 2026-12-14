@@ -20,7 +20,7 @@ function ProductStage({ product, index }: { product: Product; index: number }) {
   const inStock = product.sizes.some((s) => s.stock > 0);
   const purchasable = from !== null && inStock;
   // Staggered heights give the shelf an editorial rhythm instead of a grid of cards.
-  const offset = ["lg:mt-0", "lg:mt-40", "lg:mt-16", "lg:mt-0", "lg:mt-40", "lg:mt-16"][index];
+  const offset = ["xl:mt-0", "xl:mt-40", "xl:mt-16", "xl:mt-0", "xl:mt-40", "xl:mt-16"][index];
 
   return (
     <article data-stage className={`group relative ${offset}`} style={{ ["--accent" as string]: product.accent }}>
@@ -135,7 +135,7 @@ export function Collection() {
           </p>
         </div>
 
-        <div className="mt-20 grid gap-x-10 gap-y-20 sm:grid-cols-2 lg:mt-28 lg:grid-cols-3 lg:gap-x-14">
+        <div className="mt-20 grid gap-x-10 gap-y-20 sm:grid-cols-2 lg:mt-28 lg:gap-x-14 xl:grid-cols-3">
           {products.map((p, i) => (
             <ProductStage key={p.slug} product={p} index={i} />
           ))}

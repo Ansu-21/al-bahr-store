@@ -52,7 +52,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
               preload
               maxTilt={10}
               sizes="(min-width: 1024px) 30vw, 70vw"
-              className="group w-[min(62vw,300px)] lg:w-[min(28vw,400px)]"
+              className="group w-[min(46vw,230px)] sm:w-[280px] lg:w-[min(28vw,400px)]"
             />
             <div aria-hidden className="absolute -bottom-4 left-1/2 h-8 w-[40%] -translate-x-1/2 rounded-[50%] bg-black/70 blur-lg" />
           </div>

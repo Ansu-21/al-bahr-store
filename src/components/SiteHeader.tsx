@@ -36,14 +36,14 @@ export function SiteHeader() {
           <Image
             src="/images/brand/emblem-gold.webp"
             alt=""
-            width={38}
-            height={38}
-            className="h-9 w-9 transition-transform duration-700 ease-luxe group-hover:rotate-[8deg]"
+            width={36}
+            height={40}
+            className="h-10 w-auto transition-transform duration-700 ease-luxe group-hover:rotate-[8deg]"
           />
-          <span className="font-display text-xl tracking-wide text-champagne">Al-Bahr</span>
+          <span className="whitespace-nowrap font-display text-xl tracking-wide text-champagne">Al-Bahr</span>
         </Link>
 
-        <ul className="hidden items-center gap-10 md:flex">
+        <ul className="hidden items-center gap-10 lg:flex">
           {links.map((l) => (
             <li key={l.href}>
               <Link
@@ -73,7 +73,7 @@ export function SiteHeader() {
           </Link>
           <button
             type="button"
-            className="ml-1 p-2 text-champagne md:hidden"
+            className="ml-1 p-2 text-champagne lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             onClick={() => setOpen((o) => !o)}
@@ -87,7 +87,7 @@ export function SiteHeader() {
       </nav>
 
       {open && (
-        <div id="mobile-menu" className="border-t border-gold/15 bg-ink/95 px-6 pb-8 pt-4 backdrop-blur-md md:hidden">
+        <div id="mobile-menu" className="border-t border-gold/15 bg-ink/95 px-6 pb-8 pt-4 backdrop-blur-md lg:hidden">
           <ul className="space-y-4">
             {links.map((l) => (
               <li key={l.href}>

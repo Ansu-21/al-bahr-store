@@ -21,6 +21,10 @@ export type Product = {
   sceneImage: string; // original styled photo
   /** True when the only available photo is low resolution or borrowed from another product. */
   photoNeedsReplacing: boolean;
+  /** Signature tint used for hover light and the product page backdrop. */
+  accent: string;
+  /** Intrinsic size of jarImage, for layout-stable rendering. */
+  jarSize: [number, number];
   description: string | null;
   ingredients: string | null;
   allergens: string | null;
@@ -31,6 +35,8 @@ export type Product = {
 export const products: Product[] = [
   {
     slug: "fried-chicken-chutney-powder",
+    accent: "#d4893b",
+    jarSize: [491, 680],
     name: "Fried Chicken Chutney Powder",
     labelName: null,
     category: "Chutney powder",
@@ -46,6 +52,8 @@ export const products: Product[] = [
   },
   {
     slug: "dried-fried-chicken-chutney-powder",
+    accent: "#c9772e",
+    jarSize: [491, 680],
     name: "Dried Fried Chicken Chutney Powder",
     labelName: "Dried Fried Chicken Chutney Powder",
     category: "Chutney powder",
@@ -60,6 +68,8 @@ export const products: Product[] = [
   },
   {
     slug: "dried-anchovy-chutney-powder",
+    accent: "#4f86ad",
+    jarSize: [171, 287],
     name: "Dried Anchovy Chutney Powder",
     labelName: "Dried Fried Anchovy Chutney Powder",
     category: "Chutney powder",
@@ -74,6 +84,8 @@ export const products: Product[] = [
   },
   {
     slug: "dried-fried-prawns",
+    accent: "#e07a5f",
+    jarSize: [409, 589],
     name: "Dried Fried Prawns",
     labelName: "Dried Fried Prawns",
     category: "Seafood",
@@ -88,6 +100,8 @@ export const products: Product[] = [
   },
   {
     slug: "dates-pickle",
+    accent: "#8c4a2b",
+    jarSize: [108, 212],
     name: "Dates Pickle",
     labelName: "Dates Pickle",
     category: "Pickle",
@@ -102,6 +116,8 @@ export const products: Product[] = [
   },
   {
     slug: "chilli-pickle",
+    accent: "#b83a2a",
+    jarSize: [369, 664],
     name: "Chilli Pickle",
     labelName: "Chilli Pickle",
     category: "Pickle",
